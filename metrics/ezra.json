@@ -1,14 +1,14 @@
 {
   "label": "Ezra",
   "last_30_days": {
-    "commits": 2,
+    "commits": 3,
     "pull_requests": 0
   },
   "lifetime": {
-    "commits": 145,
+    "commits": 146,
     "pull_requests": 34
   },
-  "updated_at": "2026-12-11T20:02:39.981683Z",
+  "updated_at": "2026-12-11T20:07:55.849412Z",
   "visibility": "private",
   "window_days": 30
 }
